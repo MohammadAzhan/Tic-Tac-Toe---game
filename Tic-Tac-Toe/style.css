@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Varela+Round&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background-color: #0f1e47;
+  color: #ffc0cb;
+  height: 55px;
+  font-size: 26px;
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.gameContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 10vw);
+  grid-template-rows: repeat(3, 10vw);
+  font-family: Arial, Helvetica, sans-serif;
+  position: relative;
+}
+
+nav ul {
+  list-style-type: none;
+}
+
+.box {
+  border: 2px solid black;
+  font-size: 8vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box:hover {
+  background-color: #f7e898;
+  transition: background-color 0.5s ease, transform 0.7s ease;
+  cursor: pointer;
+}
+
+.gameInfo {
+  padding: 0 34px;
+  font-family: "Libertinus Sans", sans-serif;
+  padding-top: 20px;
+}
+
+.gameInfo img {
+  width: 0;
+  height: 105px;
+  padding-left: 20px;
+  padding-top: 35px;
+  transition: width 1s transition ease-in-out;
+}
+
+.bt-0 {
+  border-top: 0;
+}
+
+.bb-0 {
+  border-bottom: 0;
+}
+
+.br-0 {
+  border-right: 0;
+}
+
+.bl-0 {
+  border-left: 0;
+}
+
+.boxtext {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 5vw;
+  font-weight: bold;
+}
+
+#reset {
+  margin: 0 23px;
+  padding: 6px 14px;
+  background-color: #dca7ff;
+  border-radius: 7px;
+  cursor: pointer;
+  font-family: "Libertinus Sans, sans-serif";
+  font-weight: bolder;
+  font-size: 1rem;
+}
+
+.line {
+  background-color: #000000;
+  height: 3px;
+  width: 0vw;
+  position: absolute;
+  background-color: #500000;
+  transition: width 1s ease-in-out;
+}
+
+#reset:hover {
+  background-color: #000000;
+  color: gold;
+  transition: 0.2s ease-in;
+}
+
+.info {
+  font-family: "Libertinus Sans, sans-serif";
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+@media screen and (max-width: 855px) {
+  .gameContainer {
+    flex-wrap: wrap;
+  }
+  .gameInfo {
+    margin-top: 34px;
+  }
+  .gameInfo h1 {
+    font-size: 1.5rem;
+  }
+  .container {
+    display: grid;
+    grid-template-rows: repeat(3, 20vw);
+    grid-template-columns: repeat(3, 20vw);
+  }
+}
